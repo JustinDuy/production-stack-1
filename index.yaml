@@ -2,6 +2,17 @@ apiVersion: v1
 entries:
   vllm-stack:
   - apiVersion: v2
+    created: "2026-12-29T00:28:00.368633006Z"
+    description: The stack deployment of vLLM
+    digest: 5677a644965089ee4b1dfb86ae720c62dfa8282a49e5a296a2a9109c65894e74
+    maintainers:
+    - name: apostac
+    name: vllm-stack
+    type: application
+    urls:
+    - vllm-stack-0.1.66.tgz
+    version: 0.1.66
+  - apiVersion: v2
     created: "2026-12-21T22:51:03.365772937Z"
     description: The stack deployment of vLLM
     digest: 1a4f95e0602695b64439f1932edd92f0922e8302143374e78db38d457282bbef
@@ -749,4 +760,4 @@ entries:
     urls:
     - vllm-stack-0.0.2.tgz
     version: 0.0.2
-generated: "2026-12-21T22:51:03.365922541Z"
+generated: "2026-12-29T00:28:00.368832293Z"
